@@ -1,14 +1,15 @@
-# astrbot-plugin-helloworld
+# astrbot-plugin-at2reply
 
-AstrBot 插件模板 / A template plugin for AstrBot plugin feature
+Reply with the current platform persona when the bot is mentioned in a group chat.
 
-> [!NOTE]
-> This repo is just a template of [AstrBot](https://github.com/AstrBotDevs/AstrBot) Plugin.
-> 
-> [AstrBot](https://github.com/AstrBotDevs/AstrBot) is an agentic assistant for both personal and group conversations. It can be deployed across dozens of mainstream instant messaging platforms, including QQ, Telegram, Feishu, DingTalk, Slack, LINE, Discord, Matrix, etc. In addition, it provides a reliable and extensible conversational AI infrastructure for individuals, developers, and teams. Whether you need a personal AI companion, an intelligent customer support agent, an automation assistant, or an enterprise knowledge base, AstrBot enables you to quickly build AI applications directly within your existing messaging workflows.
+## Behavior
 
-# Supports
+- Trigger only when the bot is explicitly `@` mentioned in a group chat
+- Skip slash commands such as `@bot /help`
+- Reuse the current session conversation so the configured persona and history still apply
+- If the user only sends `@bot`, the plugin asks the LLM to reply naturally and ask what help is needed
 
-- [AstrBot Repo](https://github.com/AstrBotDevs/AstrBot)
-- [AstrBot Plugin Development Docs (Chinese)](https://docs.astrbot.app/dev/star/plugin-new.html)
-- [AstrBot Plugin Development Docs (English)](https://docs.astrbot.app/en/dev/star/plugin-new.html)
+## Notes
+
+- The plugin disables AstrBot's default mention-to-LLM path for matched messages to avoid duplicate replies
+- Persona injection still comes from the platform/session conversation configuration
