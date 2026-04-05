@@ -1,0 +1,8 @@
+{
+  "reply_when_quoted": {
+    "description": "机器人消息被引用时是否回复",
+    "type": "bool",
+    "hint": "开启后，群聊中引用机器人发送的消息也会触发回复；即使同时 @ 机器人，也只会回复一次。",
+    "default": true
+  }
+}

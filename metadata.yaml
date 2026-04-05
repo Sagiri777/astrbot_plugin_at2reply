@@ -1,6 +1,6 @@
 name: astrbot_plugin_at2reply
 display_name: at2reply
-desc: Reply with the current platform persona when the bot is mentioned in group chats.
-version: v1.0.0
+desc: Reply with the current platform persona when the bot is mentioned or quoted in group chats.
+version: v1.1.0
 author: Sagiri777
 repo: https://github.com/Sagiri777/astrbot_plugin_at2reply
